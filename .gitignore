@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dev-dist/
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.local
+.env
+.env.*

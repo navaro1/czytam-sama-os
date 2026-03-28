@@ -1,0 +1,17 @@
+{
+  "name": "sama-czytam",
+  "short_name": "sama-czytam",
+  "description": "Nauka czytania krok po kroku",
+  "display": "standalone",
+  "orientation": "landscape",
+  "theme_color": "#FEFDF8",
+  "background_color": "#FEFDF8",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

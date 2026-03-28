@@ -1,0 +1,136 @@
+.plot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 64px;
+  min-height: 64px;
+  border-radius: 8px;
+  padding: 8px;
+  background: #ffffff;
+  border: 2px solid #e0e0e0;
+  animation: growIn 0.4s ease-out backwards;
+  animation-delay: var(--delay, 0ms);
+}
+
+.plotLocked {
+  opacity: 0.35;
+  filter: grayscale(100%);
+}
+
+.plotFullBloom {
+  border-color: #FFD54F;
+  animation:
+    growIn 0.4s ease-out backwards,
+    sparkle 2s ease-in-out infinite;
+  animation-delay: var(--delay, 0ms), 0ms;
+}
+
+.plotEmoji {
+  font-size: 32px;
+  line-height: 1;
+}
+
+.plotLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: #9E9E9E;
+}
+
+.stageRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.stageMarker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.stageMarkerCompleted {
+  background: #4CAF50;
+  color: #ffffff;
+}
+
+.stageMarkerCurrent {
+  background: #5C6BC0;
+  color: #ffffff;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.stageMarkerLocked {
+  background: #e0e0e0;
+  color: #9E9E9E;
+}
+
+.connector {
+  height: 3px;
+  width: 24px;
+  background: #e0e0e0;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.connectorCompleted {
+  background: #4CAF50;
+}
+
+.stageGroupLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: #9E9E9E;
+  margin-bottom: 4px;
+}
+
+@keyframes growIn {
+  0% {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    filter: brightness(1);
+  }
+  50% {
+    filter: brightness(1.15);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plot {
+    animation: none;
+  }
+
+  .plotFullBloom {
+    animation: none;
+  }
+
+  .stageMarkerCurrent {
+    animation: none;
+  }
+}
