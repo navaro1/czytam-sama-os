@@ -70,6 +70,87 @@ I otwierasz http://localhost:3002 w przegladarce.
 
 Ctrl+C w terminalu, zeby zamknac serwer.
 
+## Instrukcja dla rodzica
+
+### Jak dziala aplikacja?
+
+Aplikacja uczy czytania **metoda sylabowa Cieszynskiej** — dziecko poznaje sylaby (PA, MA, KO...), potem wyrazy, a na koncu zdania. Algorytm **FSRS** (spaced repetition) decyduje kiedy ktora karta sie pojawi — karty trudniejsze wracaja czesciej, latwe rzadziej. Nie musisz sie tym zajmowac, aplikacja robi to automatycznie.
+
+### Sesja nauki
+
+Klikasz **"Cwiczmy!"** na ekranie glownym. Sesja trwa ok. 5-10 minut i sklada sie z kilku-kilkunastu kart.
+
+Kazda **nowa** karta przechodzi przez 3 fazy:
+
+1. **Powtarzanie** — czytasz na glos sylabe/wyraz, dziecko powtarza za Toba
+2. **Rozumienie** — dziecko wskazuje poprawna sylabe sposrod 4 opcji ("Gdzie jest PA?")
+3. **Nazywanie** — pokazujesz karte, dziecko czyta samodzielnie ("Co to jest?")
+
+Karty juz znane pomijaja wczesniejsze fazy — im lepiej dziecko je zna, tym szybciej przechodzi.
+
+Na koncu **oceniasz** odpowiedz dziecka trzema przyciskami:
+
+- **Nie** (czerwony) — nie wie / zle
+- **Tak** (niebieski) — dobrze, poprawnie
+- **Latwe!** (zielony) — od razu, bez zastanowienia
+
+~85-90% odpowiedzi powinno byc "Tak". "Latwe!" uzywaj gdy karta jest naprawde oczywista. Nie przejmuj sie bledami — to normalne.
+
+Mozesz tez kliknac **"Powtarzamy"** zeby powtorzyc tylko karty do powtorki (bez nowych).
+
+### Naklejki
+
+Po kazdej ukoncznonej sesji dziecko dostaje **naklejke**. Zawsze — niezaleznie od wynikow. Naklejki zbieraja sie w zakladce **Naklejki** (ikona spinacza na dole ekranu). Dodatkowe naklejki za serie: 7, 14, 30, 60, 90 dni z rzedu.
+
+### Ogrod
+
+Zakladka **Ogrod** (ikona rosliny na dole) pokazuje postepy wizualnie. Kazdy zeszyt to grządka z rosnaca roslinka:
+
+- Pusta ziemia → Sadzonka → Roslinaka → Doniczka → Kwiat → Pelny rozkwit
+
+Im wiecej kart z danego zeszytu dziecko opanuje, tym bardziej roslinaka kwitnie.
+
+### Zeszyty i postep
+
+Materialy sa podzielone na **18 zeszytow** (od prostych samoglosek po zdania). Zeszyt 1 jest odblokowany od poczatku. Nastepne odblokowuja sie gdy dziecko opanuje ~80% kart z obecnego zeszytu — aplikacja Ci to zasugeruje na ekranie glownym, a Ty decydujesz czy odblokowac.
+
+### Ustawienia (panel rodzica)
+
+Zeby wejsc w ustawienia: **przytrzymaj ikone zebatki** (na dole ekranu) przez 3 sekundy. To zabezpieczenie zeby dziecko przypadkiem nie zmienilo ustawien.
+
+W ustawieniach mozesz:
+
+- **Imie dziecka** — zmiana wyswietlanego imienia
+- **Nowe karty na sesje** (1-5, domyslnie 2) — ile nowych kart na sesje
+- **Maks. kart na sesje** (5-20, domyslnie 12) — limit kart w sesji
+- **Czas sesji** (5-15 min, domyslnie 10) — po tym czasie sesja sie konczy
+- **Efekty dzwiekowe** — wlacz/wylacz dzwieki
+- **Motyw ogrodu** — Jednorozec lub Baletnica (dekoracja rozkwitlych rozslin)
+- **Recznie odblokuj zeszyt** — jesli chcesz pominac automatyczna sugestie
+- **Eksport/import danych** — backup plikow z postepami
+- **Optymalizator FSRS** — po 500+ powtorkach mozna dostroic algorytm do dziecka (zaawansowane, nie musisz ruszac)
+- **Zmien/usun profil** — przejdz na inny profil lub usun obecny
+
+### Statystyki
+
+Na ekranie glownym klikasz **"Cwiczmy!"** i po zakonczeniu sesji widzisz podsumowanie. Pelne statystyki (wykresy, tabele, trudne karty) sa dostepne w panelu **Dashboard** — wejdziesz tam przez ustawienia.
+
+Dashboard pokazuje m.in.:
+- Wykres postepow (ile kart opanowanych w czasie)
+- Procent ukonczenia kazdego zeszytu
+- Liste kart z ktorymi dziecko ma trudnosc — mozesz je wstrzymac lub zresetowac
+
+### Profile
+
+Mozesz stworzyc kilka profili dla roznych dzieci. Kazde dziecko ma osobne postepy, naklejki i ogrod. Nowy profil tworzysz przytrzymujac "+" w ekranie wyboru profili.
+
+### Wazne zasady
+
+- **Sesje sa krotkie** — lepiej 5 minut codziennie niz 30 minut raz w tygodniu
+- **Nie pokazuj dziecku bledow** — aplikacja nie wyswietla wynikow procentowych
+- **Naklejki sa za ukonczenie sesji**, nie za wynik — kazda proba sie liczy
+- **Nie spiesz sie z odblokowywaniem zeszytow** — poczekaj az aplikacja zasugeruje gotowsc
+
 ## Aktualizacja
 
 Jesli pojawi sie nowa wersja:
